@@ -55,7 +55,37 @@ Both datasets arrive pre-chunked. For Vidhaan, only the `context` field is index
 
 ## Project Structure
 
-To be updated.
+```
+.
+├── notebooks/
+│   └── Rag_and_agentic_AI_updated.ipynb   # Full pipeline in Google Colab
+├── src/
+│   ├── __init__.py
+│   ├── config.py          # Paths, model names, top-k and other settings
+│   ├── build_index.py     # Loads datasets, embeds with BGE-M3, builds FAISS index
+│   ├── retrieval.py       # Hybrid (BM25 + dense), parent-document and compression retrievers
+│   ├── rag_pipeline.py    # Grounded prompt and answer generation
+│   ├── app.py             # Gradio interface
+│   ├── agent.py           # ReAct agent and the two search tools
+│   └── evaluate.py        # Precision@5, Recall@5, MRR and faithfulness check
+├── data/
+│   └── README.md          # Dataset sources and how to download them
+├── models/
+│   └── README.md          # Model details (BGE-M3, Qwen2.5-7B-Instruct) and the FAISS index location
+├── results/
+│   └── README.md          # Evaluation results and example outputs
+├── images/                # Architecture diagram and screenshots
+├── requirements.txt       # Python dependencies
+├── .gitignore
+└── README.md
+```
+
+| Module | Files |
+|---|---|
+| M1 Data and indexing | `build_index.py`, `config.py` |
+| M2 Retrieval and grounding | `retrieval.py`, `rag_pipeline.py` |
+| M3 Agents and orchestration | `agent.py` |
+| M4 Interface and evaluation | `app.py`, `evaluate.py` |
 
 ## Installation & Setup
 
