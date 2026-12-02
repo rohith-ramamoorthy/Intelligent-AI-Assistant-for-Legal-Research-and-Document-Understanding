@@ -33,32 +33,6 @@ Lawyers, law students and researchers spend hours manually searching large volum
 ## System Architecture
 ![System Architecture](images/System%20Architecture.png)
 
-
-
-
-
-
-```
-Question
-   |
-   v
-ReAct agent (Qwen2.5-7B-Instruct)                            [M3 Agents]
-   |  chooses a tool
-   +--> search_case_law
-   +--> search_legal_knowledge
-            |
-            v
-Hybrid retrieval (BM25 + dense) + contextual compression     [M2 Retrieval]
-            |
-            v
-FAISS indexes (case law / legal knowledge), BGE-M3           [M1 Indexing]
-            |
-            v
-Grounded, source-cited answer -> Gradio UI + evaluation      [M4 Interface]
-```
-
-Note: the Gradio app currently runs the basic RAG pipeline (dense top-5 search), and the agent runs in the notebook.
-
 ## Technologies
 
 | Area | Tools |
