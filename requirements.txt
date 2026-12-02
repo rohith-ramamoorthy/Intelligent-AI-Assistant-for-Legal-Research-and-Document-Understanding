@@ -1,0 +1,16 @@
+datasets
+sentence-transformers
+faiss-cpu
+langchain
+langchain-community
+langchain-core
+langchain-huggingface
+langchain-text-splitters
+langgraph
+rank_bm25
+transformers
+accelerate
+bitsandbytes
+torch
+pymupdf
+gradio
