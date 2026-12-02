@@ -31,8 +31,12 @@ Lawyers, law students and researchers spend hours manually searching large volum
 - Evaluation with Precision@5, Recall@5, MRR and an LLM faithfulness check.
 
 ## System Architecture
-![System Architecture]
-(System%20Architecture.png)
+![System Architecture](images/System%20Architecture.png)
+
+
+
+
+
 
 ```
 Question
